@@ -90,6 +90,10 @@ Basic spoof prevention does not fully block high-quality video attacks
 Designed for small to medium user groups
 
 How to Run the Project
+### Privacy Note
+Face embedding files (`.npy`) are not included in this repository for privacy reasons.  
+Users can generate their own face embeddings locally by running `register_face.py`.
+
 1. Register a Face
 python register_face.py
 
@@ -103,6 +107,16 @@ First successful recognition → Punch-In
 Second recognition on same day → Punch-Out
 
 Further attempts → Already Marked
+
+face-auth-attendance-system/
+│
+├── register_face.py
+├── recognize_attendance.py
+├── README.md
+├── requirements.txt
+├── faces/
+│   └── .gitkeep
+
 
 Unknown faces are not recorded
 
